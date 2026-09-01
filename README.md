@@ -1188,6 +1188,7 @@ Need to install script. Thanks for that, <a href='https://github.com/scipag'> Sc
 				<li>Check out .ssh folder in <code>/home/&lt;USERNAME>/.ssh</code> or <code>/root/.ssh</code></li>
 				<li>Check out all environment variables <code> env </code></li>
 				<li>Check out login shells exist on the server - <code> cat /etc/shells </code> </li>
+				<li>Check binary capabilities - <code>getcap -r / 2>/dev/null</code></li>
 				<li>Check out Cron Tab:</li>
 					<p><code>ls -la /etc/cron.d</code>
 					<p><code>ls -la /etc/init.d</code>
