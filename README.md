@@ -1355,7 +1355,7 @@ Need to install script. Thanks for that, <a href='https://github.com/scipag'> Sc
 		<p> <a href='https://hunter.io/'>Hunter</a> and <a href='http://www.skymem.info/'>Skymem</a> - search for corporate email addresses by URL
 		<p> <a href='https://whatsmyname.app/'>Whatsmyname</a> - searches for accounts on various services by username. The service is based on <a href='https://github.com/WebBreacher/WhatsMyName'>publicly available JSON</a>
 		<p> <a href='https://www.user-searcher.com/'>User Searcher</a> - a free tool that helps find users by login on over 2,000 websites
-		<p> <a href='https://checkusernames.com/'>CheckUserNames</a>, <a href='https://instantusername.com/#/'>Instant</a>, <a href='https://www.namecheckr.com/'>Namecheckr</a>, <a 							href='https://www.peekyou.com/username'>Peekyou</a>, <a href='https://usersearch.org/'>Usersearch</a> - online services for searching user accounts by username
+		<p> <a href='https://checkusernames.com/'>CheckUserNames</a>, <a href='https://instantusername.com/#/'>Instant</a>, <a href='https://www.namecheckr.com/'>Namecheckr</a>, <a 							href='https://www.peekyou.com/username'>Peekyou</a>, <a href='https://usersearch.com/'>Usersearch</a> - online services for searching user accounts by username
 </ol>
 
 <h3 align='right'><a href='#start'> <-- Back </a></h3> 
